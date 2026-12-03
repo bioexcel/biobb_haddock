@@ -18,8 +18,7 @@
     },
     "required": [
         "input_haddock_wf_data",
-        "output_haddock_wf_data",
-        "docking_output_zip_path"
+        "output_haddock_wf_data"
     ],
     "properties": {
         "input_haddock_wf_data": {

@@ -902,7 +902,7 @@ Command:
 ```python
 rigid_body -h
 ```
-    usage: rigid_body [-h] [-c CONFIG] --input_haddock_wf_data INPUT_HADDOCK_WF_DATA --output_haddock_wf_data OUTPUT_HADDOCK_WF_DATA --docking_output_zip_path DOCKING_OUTPUT_ZIP_PATH [--ambig_restraints_table_path AMBIG_RESTRAINTS_TABLE_PATH] [--unambig_restraints_table_path UNAMBIG_RESTRAINTS_TABLE_PATH] [--hb_restraints_table_path HB_RESTRAINTS_TABLE_PATH] [--haddock_config_path HADDOCK_CONFIG_PATH]
+    usage: rigid_body [-h] [-c CONFIG] --input_haddock_wf_data INPUT_HADDOCK_WF_DATA --output_haddock_wf_data OUTPUT_HADDOCK_WF_DATA [--docking_output_zip_path DOCKING_OUTPUT_ZIP_PATH] [--ambig_restraints_table_path AMBIG_RESTRAINTS_TABLE_PATH] [--unambig_restraints_table_path UNAMBIG_RESTRAINTS_TABLE_PATH] [--hb_restraints_table_path HB_RESTRAINTS_TABLE_PATH] [--haddock_config_path HADDOCK_CONFIG_PATH]
     
     Wrapper of the HADDOCK3 RigidBody module.
     
@@ -916,10 +916,10 @@ rigid_body -h
                             Path to the input directory containing all the current Haddock workflow data. Accepted formats: directory, zip.
       --output_haddock_wf_data OUTPUT_HADDOCK_WF_DATA
                             Path to the output directory containing all the current Haddock workflow data. Accepted formats: directory, zip.
-      --docking_output_zip_path DOCKING_OUTPUT_ZIP_PATH
-                            Path to the output PDB file collection in zip format. Accepted formats: zip.
     
     optional arguments:
+      --docking_output_zip_path DOCKING_OUTPUT_ZIP_PATH
+                            Path to the output PDB file collection in zip format. Accepted formats: zip.
       --ambig_restraints_table_path AMBIG_RESTRAINTS_TABLE_PATH
                             Path to the input TBL file containing a list of ambiguous restraints for docking. Accepted formats: tbl.
       --unambig_restraints_table_path UNAMBIG_RESTRAINTS_TABLE_PATH
